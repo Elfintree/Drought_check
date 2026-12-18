@@ -1,0 +1,10 @@
+# Завантажені дані (220+ МБ, відтворюються download_data.py)
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.log
+~$*
+output/lvivska_1991-2026/
